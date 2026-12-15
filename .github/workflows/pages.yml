@@ -36,9 +36,11 @@ jobs:
         env:
           # The hosting address comes from GitHub Pages at build time, not from the source code.
           ADDIN_BASE_URL: ${{ steps.pages.outputs.base_url }}
+      # Site taken down while Baseline is updated: every page, the add-in panel included, shows
+      # "Updates in progress". To bring the add-in back, change this path back to dist.
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: maintenance
 
   deploy:
     if: github.event_name != 'pull_request'
