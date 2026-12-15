@@ -156,3 +156,10 @@ Measured on 180 sheets from 130 public sample workbooks (`tools/noise`), then fi
 - More reach: totals that start late, SUBTOTAL totals, letter tickmarks in a "Tick" column, sign-off applied to
   any sheet with a procedure reviewer on it.
 - The full register of what each flag can and can't see is `docs/LIMITATIONS.md`.
+
+## 2026-12-15: Website taken down for updates
+- At the owner's request the whole GitHub Pages site now shows "Updates in progress": the download page, the add-in
+  panel (`taskpane.html`) and every other address (`404.html`). The files are in `maintenance/`; the workflow still
+  runs the tests and the build but publishes `maintenance/` instead of `dist/`.
+- To bring the add-in back, set the upload path in `.github/workflows/pages.yml` back to `dist`.
+
